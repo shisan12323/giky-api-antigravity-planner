@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "giky-api-creative-planner",
+  "displayName": "Giky API Creative Planner",
+  "version": "0.1.0",
+  "description": "Plan and quote product imagery and short videos using 20 creative workflows and the public Giky API model catalog.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Plan a product hero image and quote its current generation configuration.",
+    "Turn this approved listing image into a short-video brief with a live cost estimate.",
+    "Plan two paid social creative variants and write evaluation criteria for each."
+  ],
+  "author": {
+    "name": "Giky API",
+    "url": "https://gikyapi.com/"
+  },
+  "homepage": "https://gikyapi.com/",
+  "repository": "https://github.com/shisan12323/giky-api-antigravity-planner",
+  "keywords": [
+    "image-generation",
+    "video-generation",
+    "creative-planning",
+    "pricing"
+  ]
+}
